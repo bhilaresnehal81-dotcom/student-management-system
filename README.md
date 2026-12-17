@@ -16,7 +16,7 @@ The student management System is web-based application designed to manage studen
 The system reduces manual paperwork and makes student information management easier. 
 
 ## project features 
-- student registration
-- student login
-- student dashboard
-- 
+- registration
+- login
+- dashboard
+- student
